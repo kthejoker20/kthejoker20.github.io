@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kthejoker20.github.io/Noob_Auto_Stacker/sitemap.xml
